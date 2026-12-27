@@ -1,0 +1,19 @@
+[
+  {"method": "GET", "path": "/v1/prices/retail", "params": ["country", "currency", "cursor", "from", "fuel", "fuel_group", "interval", "limit", "page", "real", "region", "to"]},
+  {"method": "GET", "path": "/v1/prices/latest", "params": ["compare", "countries", "currency", "cursor", "fuel", "include_old", "page", "per_page", "region", "sort"]},
+  {"method": "GET", "path": "/v1/prices/set", "params": ["country", "currency", "cursor", "date", "from", "fuel", "page", "per_page", "region", "to"]},
+  {"method": "GET", "path": "/v1/stations", "params": ["bbox", "brand", "changed_since", "city", "country", "currency", "cursor", "fuel", "fuel_group", "ids", "include_stale", "max_checked_age_hours", "near", "page", "per_page", "radius_km", "region", "sort"]},
+  {"method": "GET", "path": "/v1/stations/{id}", "params": ["currency", "id"]},
+  {"method": "GET", "path": "/v1/stations/{id}/history", "params": ["currency", "cursor", "from", "fuel", "id", "page", "per_page", "to"]},
+  {"method": "GET", "path": "/v1/benchmarks", "params": []},
+  {"method": "GET", "path": "/v1/benchmarks/{benchmark}", "params": ["benchmark", "currency", "cursor", "from", "interval", "limit", "page", "real", "to"]},
+  {"method": "GET", "path": "/v1/taxes", "params": ["component", "country", "currency", "cursor", "from", "fuel", "page", "per_page", "to"]},
+  {"method": "GET", "path": "/v1/breakdown", "params": ["country", "fuel"]},
+  {"method": "GET", "path": "/v1/passthrough", "params": ["fit", "fuel", "place"]},
+  {"method": "GET", "path": "/v1/countries", "params": ["cursor", "page", "per_page", "region"]},
+  {"method": "GET", "path": "/v1/countries/{country}", "params": ["country"]},
+  {"method": "GET", "path": "/v1/series", "params": ["country", "cursor", "family", "page", "per_page", "product", "q"]},
+  {"method": "GET", "path": "/v1/series/{series}", "params": ["currency", "cursor", "from", "limit", "page", "real", "series", "to"]},
+  {"method": "GET", "path": "/v1/fx", "params": ["currency", "cursor", "from", "limit", "page", "to"]},
+  {"method": "GET", "path": "/v1/usage", "params": []}
+]
