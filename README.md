@@ -48,7 +48,7 @@ What a country holds differs. `oil.countries.get("fr")` lists its fuels and ever
 ## Install
 
 ```bash
-pip install git+https://github.com/OilAPI/python-sdk
+pip install oilapi
 ```
 
 Python 3.9 or newer. The only dependency is [httpx](https://www.python-httpx.org).
