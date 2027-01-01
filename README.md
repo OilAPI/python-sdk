@@ -367,4 +367,4 @@ Any path can also be asked for directly: `oil.get("/v1/stations/{id}/history", {
 
 ## Licence
 
-The code is MIT licensed, see [LICENSE](LICENSE). The data is under the [API's terms](https://oilapi.net/terms).
+The code is MIT licensed, see [LICENSE](LICENSE).
